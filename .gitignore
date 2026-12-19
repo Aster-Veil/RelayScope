@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local session exports, databases and credentials
+*.jsonl
+*.jsonl.zst
+*.log
+*.sqlite*
+*.db
+.env
+.env.*
+.venv/
+node_modules/

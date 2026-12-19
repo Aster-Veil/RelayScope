@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RelayScope · 协作观察</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="vendor/katex.min.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="app.css">
+  <script src="vendor/markdown-it.min.js" defer></script>
+  <script src="vendor/katex.min.js" defer></script>
+  <script src="vendor/prism.min.js" data-manual defer></script>
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <aside id="library">
+    <header><img src="logo.svg" width="30" height="30" alt=""><strong>RelayScope</strong>
+      <button data-action="sidebar" class="icon" title="收起会话列表" data-icon="side"></button>
+    </header>
+    <section class="filters">
+      <label class="search"><i data-icon="search"></i><input type="search" id="query" placeholder="搜索会话、模型或 ID" aria-label="搜索会话、模型或 ID"><kbd>⌘ K</kbd></label>
+      <nav id="filters"></nav>
+    </section>
+    <section id="sessions" class="scroll"></section>
+    <footer><button data-action="refresh" id="sync"></button><span class="spacer"></span><i data-icon="lock"></i>本机只读</footer>
+  </aside>
+  <main>
+    <header id="bar"></header>
+    <nav id="route" aria-label="本轮交接路径"></nav>
+    <div id="workspace">
+      <section id="trace" aria-label="执行记录" hidden>
+        <header id="tabs"></header>
+        <div id="steps" class="scroll"></div>
+      </section>
+      <section id="panes"></section>
+    </div>
+    <footer id="dock"></footer>
+  </main>
+  <div id="shade" data-action="sidebar"></div>
+  <dialog id="modal"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>

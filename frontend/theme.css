@@ -1,0 +1,36 @@
+/* RelayScope · 可调主题。布局和组件规则见 app.css，使用约定见 DESIGN.md。 */
+:root {
+  color-scheme:light;
+  --canvas:#fff; --panel:#f6f7fb; --surface:#fafbfe; --hover:#edeff6;
+  --ink:#1e2334; --text:#303549; --sub:#646b81; --faint:#70788f;
+  --line:#e4e7f0; --edge:#d9ddea; --rail-line:#d9deeb;
+  --accent:#5e51c8; --accent-ink:#5043b3; --accent-hover:#4c3eb5;
+  --pale:#efedff; --tint:#faf9ff; --accent-edge:#d6d1fa; --on-accent:white;
+  --green:#107b69; --mint:#e3f5ef; --live:#11a781; --live-bg:#f4fbf8;
+  --slate:#60708c; --mist:#ebeff6; --warning:#a65a20; --danger:#b94740;
+  --code:#f6f7fc; --code-head:#eef0f7; --hit:#fff1a4; --hit-active:#ffc35c;
+  --shadow:0 2px 6px #23294209; --float-shadow:0 8px 30px #26234517;
+  --modal-shadow:0 20px 70px #1616332b; --shade:#1a193044;
+  --ui:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:"SFMono-Regular",Menlo,monospace;
+  --caption:12px; --label:13px; --body:14px; --title:17px; --brand:20px;
+  --reading:16px; --leading:1.92; --code-size:13.5px;
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:20px; --s6:24px; --s8:32px;
+  --radius-sm:6px; --radius:9px; --radius-lg:14px;
+  --icon-size:17px; --icon-button:32px; --control:36px; --compact:28px;
+  --avatar:30px; --logo:30px; --dot:6px; --tree-indent:16px;
+  --rail:clamp(272px,21vw,336px); --trace:clamp(280px,24vw,360px);
+  --header:76px; --toolbar:54px; --footer:48px; --stage:56px;
+  --gutter:clamp(16px,2vw,32px); --measure:900px; --paper-pad:clamp(28px,4vw,64px);
+  --dialog:640px; --motion:140ms;
+}
+@media(max-width:980px){
+  :root{--rail:min(306px,90vw);--drawer:1}
+}
+@media(max-width:760px){
+  :root{--overlay:1;--header:66px;--toolbar:48px;--stage:50px;--gutter:12px;--paper-pad:20px;--footer:44px;--title:15px}
+}
+@media(max-width:540px){
+  :root{--icon-button:30px;--control:32px;--avatar:26px;--gutter:10px;--reading:15px}
+}
+@media(prefers-reduced-motion:reduce){:root{--motion:0ms}}
